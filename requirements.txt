@@ -1,0 +1,6 @@
+langgraph
+langchain_community
+langchain_community
+python-dotenv
+ipykernel
+langchain-openai
